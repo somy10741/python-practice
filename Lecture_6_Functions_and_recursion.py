@@ -56,3 +56,15 @@
 # check_even_or_odd(9)
 
 #<-------------------Recursion--------------------->
+# Write a function to 5,4,3,2,1 with the help of recurion
+
+def show(a):
+    if(a==0):
+        return
+    print(a,end=" ")
+    show(a-1)
+    print(a,end=" ")
+    show(a-1)
+show(2)
+
+
